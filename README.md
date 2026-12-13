@@ -55,3 +55,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-utilities-import-validator) | [README](https://github.com/simoouahbiGHALINOA/eco-utilities-import-validator#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-utilities-import-validator/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Utilities Import Validator** - ECO-SYS Utilities project focused on data import validation, maintained in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-import-validator/](https://simoouahbighalinoa.github.io/eco-utilities-import-validator/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
