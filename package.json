@@ -1,5 +1,5 @@
 {
-  "name": "eco-utilities-import-validator",
+  "name": "@eco/utilities-import-validator",
   "version": "1.0.0",
   "private": true,
   "type": "module",
